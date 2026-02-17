@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Last Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Final chapter gets a unique, darker treatment */
+    .human-pov.final-chapter {
+      background: linear-gradient(180deg, #080e1a 0%, #0c1828 30%, #0a1420 60%, #050a14 100%);
+    }
+
+    .human-pov.final-chapter .prose {
+      color: #98aec0;
+    }
+
+    .human-pov.final-chapter .chapter-title {
+      color: #b8cce0;
+    }
+
+    .headline {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 400;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #7a9ab4;
+      text-align: center;
+      margin: 2em 0;
+      opacity: 0.7;
+    }
+
+    .final-line {
+      margin-top: 3em;
+      padding-top: 2em;
+      border-top: 1px solid rgba(122, 176, 208, 0.1);
+    }
+
+    .colophon {
+      text-align: center;
+      margin-top: 8vh;
+      padding-top: 4vh;
+      border-top: 1px solid rgba(122, 176, 208, 0.08);
+    }
+
+    .colophon a {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 300;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #4a6a80;
+      transition: color 0.3s ease;
+    }
+
+    .colophon a:hover {
+      color: #7ab0d0;
+    }
+  </style>
+</head>
+<body class="human-pov final-chapter page-wrapper">
+
+  <div class="reading-progress"></div>
+
+  <!-- Ocean Background -->
+  <div class="ocean-bg">
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+  <div class="particles"></div>
+
+  <!-- Content -->
+  <div class="chapter-container">
+    <header class="chapter-header fade-in">
+      <h1 class="chapter-title">Last Contact</h1>
+      <p class="chapter-subtitle"><span class="bold-marker">2242 PMT</span> &nbsp;||&nbsp; 58th Northern Migration</p>
+    </header>
+
+    <div class="prose">
+      <p class="fade-in">The blockade started shockingly swiftly.</p>
+
+      <p class="fade-in">In a few hours, pods stretched across the shipping lanes from San Pedro to Catalina, a living wall. Tankers rerouted. Fishing vessels froze in place. The headlines spiraled faster than Iris could read.</p>
+
+      <p class="headline fade-in">Sperm Whale Groups Disrupt LA Harbor Traffic</p>
+
+      <p class="fade-in">Iris sat on the cot in the comms room, scrolling faster, breath hitching.</p>
+
+      <p class="fade-in">In the chaos, an old destroyer, the Essex, approached under orders to escort commercial vessels. Kiki's pod surged around it, clicking warnings that no sailor could understand.</p>
+
+      <p class="fade-in final-line">The whales rammed the hull. Sank her. They had no hope. The retaliation was swift and total. The singing stopped. The vibrations throughout my body wouldn't.</p>
+    </div>
+
+    <nav class="chapter-nav">
+      <a href="06-unsingable.html">&larr; Unsingable</a>
+      <span class="nav-spacer"></span>
+      <a href="index.html">Return to Surface &rarr;</a>
+    </nav>
+
+    <div class="colophon">
+      <a href="index.html">Last Contact</a>
+    </div>
+  </div>
+
+  <!-- Audio Control -->
+  <button class="audio-control" aria-label="Toggle whale song audio" title="Toggle whale song">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+    </svg>
+  </button>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
